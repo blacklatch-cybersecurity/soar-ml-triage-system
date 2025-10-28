@@ -1,0 +1,5 @@
+alert_id,severity,source_ip,destination_ip,protocol,label
+1,high,192.168.1.10,10.0.0.2,TCP,malicious
+2,low,192.168.1.5,10.0.0.3,UDP,benign
+3,medium,172.16.0.4,10.0.0.4,TCP,malicious
+4,low,192.168.1.9,10.0.0.7,UDP,benign
